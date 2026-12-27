@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "AgeGroupChecker", "AgeGroupChecker\AgeGroupChecker.vcxproj", "{0B6C33A1-E0C9-4F8F-A75B-568366D32663}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0B6C33A1-E0C9-4F8F-A75B-568366D32663}.Debug|x64.ActiveCfg = Debug|x64
+		{0B6C33A1-E0C9-4F8F-A75B-568366D32663}.Debug|x64.Build.0 = Debug|x64
+		{0B6C33A1-E0C9-4F8F-A75B-568366D32663}.Debug|x86.ActiveCfg = Debug|Win32
+		{0B6C33A1-E0C9-4F8F-A75B-568366D32663}.Debug|x86.Build.0 = Debug|Win32
+		{0B6C33A1-E0C9-4F8F-A75B-568366D32663}.Release|x64.ActiveCfg = Release|x64
+		{0B6C33A1-E0C9-4F8F-A75B-568366D32663}.Release|x64.Build.0 = Release|x64
+		{0B6C33A1-E0C9-4F8F-A75B-568366D32663}.Release|x86.ActiveCfg = Release|Win32
+		{0B6C33A1-E0C9-4F8F-A75B-568366D32663}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D2B64F9D-BFF7-473F-A5CA-77E03F70FEF6}
+	EndGlobalSection
+EndGlobal
